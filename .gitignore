@@ -1,0 +1,14 @@
+*.o
+*.obj
+*.exe
+*.vvp
+*.vcd
+*.lxt
+*.lxt2
+*.ghw
+*.fst
+*.vstf
+obj_dir/
+*.log
+.vscode/
+.idea/
